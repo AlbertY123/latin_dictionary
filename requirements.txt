@@ -1,0 +1,2 @@
+# This project uses only the Python 3 standard library — no dependencies.
+# The file is kept so hosting platforms detect a Python app.

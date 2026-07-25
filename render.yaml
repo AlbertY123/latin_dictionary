@@ -1,0 +1,12 @@
+# Render blueprint. In the Render dashboard: New + -> Blueprint -> pick this
+# repo, and it will create the service automatically using these settings.
+services:
+  - type: web
+    name: latin-dictionary
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python app.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.4"
